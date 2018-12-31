@@ -11,7 +11,7 @@ The early model is sold with 4gb internal storage, the later with 16gb
 ## UART / Serial Console
 The solder points for the serial console are easy accessible on the top of the pcb.
 
-![K3P serial console](https://github.com/JackD83/Ingenic_JZ47xx/raw/master/wiki/images/Serial_small.png
+![K3P serial console](https://github.com/JackD83/Ingenic_JZ47xx/raw/master/wiki/images/Serial_small.png)
 # 16gb
 
 * Ingenic jz4760**B** cpu
