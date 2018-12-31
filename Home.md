@@ -5,7 +5,7 @@ This Wiki aims to collect all the information I gathered about the Ingenic_JZ47x
 * RS07
 * [PAP KIII Plus (K3P)](K3P-Hardware)
 # Firmware
-* [General](General Firmware Info)
+* [General](General-Firmware-Info)
 * RS97
 * RS07
 * PAP KIII Plus (K3P)
