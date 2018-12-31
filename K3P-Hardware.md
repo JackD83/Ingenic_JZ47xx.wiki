@@ -1,6 +1,8 @@
 There are two know revisions of the K3P and different colors.
 The early model is sold with 4gb internal storage, the later with 16gb
 
+The K3P has dedicated volume up and volume down buttons instead of a volume wheel
+
 # 4gb
 ![PAP 3III Plus](https://github.com/JackD83/Ingenic_JZ47xx/raw/master/wiki/images/PAPK3.png)
 
