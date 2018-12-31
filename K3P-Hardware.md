@@ -2,7 +2,7 @@ There are two know revisions of the K3P and different colors.
 The early model is sold with 4gb internal storage, the later with 16gb
 
 # 4gb
-![PAP 3III Plus](https://github.com/JackD83/Ingenic_JZ47xx/raw/master/wiki/images/PAPK3.png)
+![PAP 3III Plus](https://github.com/JackD83/Ingenic_JZ47xx/raw/master/wiki/images/PAPK3.png | width = 200)
 
 
 * Ingenic jz4760 cpu
