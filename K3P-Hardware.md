@@ -14,7 +14,8 @@ console [early0] enabled
 CPU revision is: 2ed0024f (Ingenic JZRISC)
 FPU revision is: 00770100
 CPU clock: 528MHz, System clock: 264MHz, Peripheral clock: 132MHz, Memory clock: 132MHz
-JZ4760 Lepus board setup`
+JZ4760 Lepus board setup
+```
 
 ## UART / Serial Console
 The solder points for the serial console are easy accessible on the top of the pcb.
